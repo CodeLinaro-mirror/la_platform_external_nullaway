@@ -3,11 +3,12 @@ description:
     "Null-safety checking tool"
 
 third_party {
-  url {
-    type: GIT
-    value: "https://github.com/uber/nullaway"
+  identifier {
+    type: "Git"
+    value: "https://github.com/uber/nullaway.git"
+    version: "20e29146ce179d4d24ba8702fb14ccbe63b04a1d"
+    closest_version: "v0.9.5"
   }
-  version: "0.9.5"
   last_upgrade_date { year: 2022 month: 02 day: 04 }
   license_type: NOTICE
 }
